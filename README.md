@@ -1,0 +1,1 @@
+AbuApp es un asistente virtual diseñado para acompañar a adultos mayores en su vida diaria, facilitando el acceso a información, recordatorios y asistencia básica mediante una interfaz simple y amigable. El proyecto está desarrollado utilizando PHP como tecnología principal.
